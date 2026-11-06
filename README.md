@@ -1,4 +1,7 @@
 # MatchPointDB: ATP Analytics Pipeline
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 
 ![MatchPointDB logo](images/logo.png)
 
