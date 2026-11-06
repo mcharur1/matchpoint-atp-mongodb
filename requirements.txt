@@ -1,0 +1,9 @@
+pymongo
+dnspython
+certifi
+pandas
+requests
+matplotlib
+seaborn
+python-dotenv
+jupyter
