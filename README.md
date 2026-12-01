@@ -62,4 +62,4 @@ The PDF is created next to the notebook. Your connection string only lives in `.
 
 ## AI disclosure
 
-AI was used for debugging, exploring MongoDB operators beyond the course, generating plots, and improving sentence flow.
+AI was used for debugging, exploring MongoDB operators, generating plots, and improving sentence flow.
