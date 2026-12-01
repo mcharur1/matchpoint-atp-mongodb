@@ -7,8 +7,6 @@
 
 A MongoDB data pipeline that joins four ATP seasons (2023–2026) with tournament weather data, then uses aggregation pipelines to ask: **do factors outside playing ability (weather, home country, age) affect how professional tennis matches unfold?**
 
-Built for the NoSQL Lab course (MSc Applied Data Science and AI, HSLU).
-
 **[Read the full report (PDF)](report/matchpointdb_atp_analytics.pdf)**
 
 ## What it does
